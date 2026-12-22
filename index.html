@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="./static/icon-180.png">
   <link rel="manifest" href="./static/manifest.webmanifest">
   <link rel="icon" href="./static/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./static/style-v5.css">
+  <link rel="stylesheet" href="./static/style-v6.css">
   <title>TABLE LAY | 코스 컨트롤</title>
 </head>
 <body>
@@ -108,9 +108,15 @@
     <div class="modal-header"><div><span class="modal-eyebrow">GUEST DETAILS</span><h2 id="table-modal-title">TABLE 01</h2></div><button type="button" class="close-btn" data-close="table-dialog" aria-label="닫기">×</button></div>
     <form id="table-form" class="modal-body">
       <label class="registration-row"><input type="checkbox" id="table-assigned" checked><span><strong>이번 회차에 테이블 등록</strong><small>착석 완료와 코스 시작은 각각 별도의 단계입니다.</small></span></label>
-      <div class="reservation-name-field">
-        <label for="reservation-name" class="field-label">예약자 이름</label>
-        <input type="text" id="reservation-name" maxlength="60" autocomplete="off">
+      <div class="reservation-meta-grid">
+        <div class="reservation-name-field">
+          <label for="reservation-name" class="field-label">예약자 이름</label>
+          <input type="text" id="reservation-name" maxlength="60" autocomplete="off">
+        </div>
+        <div class="reservation-name-field">
+          <label for="wine-sampler" class="field-label">와인 샘플러</label>
+          <select id="wine-sampler"><option value="">미설정</option><option value="0">없음 (0개)</option><option value="1">1개</option><option value="2">2개</option><option value="3">3개</option><option value="4">4개</option><option value="5">5개</option><option value="6">6개</option></select>
+        </div>
       </div>
       <div class="form-grid">
         <div><label class="field-label">인원수</label><div class="stepper"><button type="button" id="party-minus" aria-label="인원 줄이기">−</button><output id="party-value">2명</output><button type="button" id="party-plus" aria-label="인원 늘리기">+</button></div></div>
@@ -188,6 +194,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="./static/sync-v5.js" defer></script>
-  <script src="./static/app-v5.js" defer></script>
+  <script src="./static/app-v6.js" defer></script>
 </body>
 </html>

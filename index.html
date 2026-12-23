@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="./static/icon-180.png">
   <link rel="manifest" href="./static/manifest.webmanifest">
   <link rel="icon" href="./static/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./static/style-v6.css">
+  <link rel="stylesheet" href="./static/style-v7.css">
   <title>TABLE LAY | 코스 컨트롤</title>
 </head>
 <body>
@@ -48,6 +48,7 @@
     <section class="quantity-bar" aria-label="앞으로 제공할 요리 수량">
       <div class="quantity-title"><strong>현재 · 다음</strong><span id="quantity-grand">0개</span></div>
       <div id="quantity-list" class="quantity-list" aria-live="polite"><span class="quantity-placeholder">등록된 테이블이 없습니다.</span></div>
+      <div id="quail-prep" class="quail-prep" aria-live="polite" hidden></div>
     </section>
 
     <div class="board-heading">
@@ -117,6 +118,10 @@
           <label for="wine-sampler" class="field-label">와인 샘플러</label>
           <select id="wine-sampler"><option value="">미설정</option><option value="0">없음 (0개)</option><option value="1">1개</option><option value="2">2개</option><option value="3">3개</option><option value="4">4개</option><option value="5">5개</option><option value="6">6개</option></select>
         </div>
+      </div>
+      <div id="quail-extra-field" class="reservation-name-field" hidden>
+        <label for="quail-extra" class="field-label">메추리 추가 (테이블당)</label>
+        <select id="quail-extra" disabled><option value="0">없음</option><option value="1">1접시 추가</option></select>
       </div>
       <div class="form-grid">
         <div><label class="field-label">인원수</label><div class="stepper"><button type="button" id="party-minus" aria-label="인원 줄이기">−</button><output id="party-value">2명</output><button type="button" id="party-plus" aria-label="인원 늘리기">+</button></div></div>
@@ -194,6 +199,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="./static/sync-v5.js" defer></script>
-  <script src="./static/app-v6.js" defer></script>
+  <script src="./static/app-v7.js" defer></script>
 </body>
 </html>

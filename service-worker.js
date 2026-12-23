@@ -1,11 +1,11 @@
 /* TABLE LAY PWA — all assets are relative so GitHub Pages project URLs work. */
-const CACHE_NAME = 'tablelay-offline-v6-20261222-wine-sampler';
+const CACHE_NAME = 'tablelay-offline-v7-20261223-quail-sampler';
 const APP_FILES = [
   './',
   './index.html',
-  './static/app-v6.js',
+  './static/app-v7.js',
   './static/sync-v5.js',
-  './static/style-v6.css',
+  './static/style-v7.css',
   './static/manifest.webmanifest',
   './static/icon.svg',
   './static/icon-180.png',
